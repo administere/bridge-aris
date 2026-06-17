@@ -1,0 +1,30 @@
+__pycache__/
+*.pyc
+
+# Binary outputs — don't track in git
+*.las
+*.laz
+*.FCStd
+*.step
+*.stl
+
+# Generated
+test_drawings/
+test_params.json
+test_design.json
+realistic_test_params.json
+realistic_params.json
+arch_test_params.json
+bridge_test.las
+bridge_realistic_test.las
+bridge_arch_test.las
+bridge_output/
+
+# ARIS — symlinks managed by setup-aris.sh
+.claude/skills/
+.aris/
+.aris/meta/
+.claude/settings.local.json
+
+# OS
+*:Zone.Identifier

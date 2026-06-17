@@ -1,0 +1,6 @@
+{
+  "params": "bridge_params.json",
+  "output": "bridge.FCStd",
+  "drawing": "bridge_drawing.svg",
+  "analyze": false
+}
